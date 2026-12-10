@@ -1,6 +1,6 @@
 {
   "name": "create-three-bun-ox",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "description": "A minimal Bun + Three.js template with oxlint and oxfmt.",
   "homepage": "https://github.com/spinualexandru/create-three-bun-ox#readme",
   "bugs": {
@@ -44,11 +44,11 @@
     "three": "^0.187.0"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.4",
+    "@types/bun": "^1.4.5",
     "@types/three": "^0.187.0",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.91.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^7.0.2"
   },
-  "packageManager": "bun@1.4.4"
+  "packageManager": "bun@1.4.5"
 }

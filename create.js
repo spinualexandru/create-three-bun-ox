@@ -76,10 +76,10 @@ writeFileSync(
       },
       dependencies: { three: "^0.187.0" },
       devDependencies: {
-        "@types/bun": "^1.4.4",
+        "@types/bun": "^1.4.5",
         "@types/three": "^0.187.0",
-        oxfmt: "^0.76.0",
-        oxlint: "^1.91.0",
+        oxfmt: "^0.82.0",
+        oxlint: "^1.97.0",
         typescript: "^7.0.2",
       },
     },
